@@ -1,0 +1,28 @@
+class ATM:
+
+    def __init__(self):
+        self.__pin = ""
+        self.__balance = 0
+
+    # Getter
+    def get_pin(self):
+        return self.__pin
+
+    # Setter
+    def set_pin(self, new_pin):
+        if isinstance(new_pin, str):
+            self.__pin = new_pin
+            print("PIN changed successfully")
+        else:
+            print("PIN must be a string")
+
+    # Getter
+    def get_balance(self):
+        return self.__balance
+
+    # Setter
+    def set_balance(self, amount):
+        if amount >= 0:
+            self.__balance = amount
+        else:
+            print("Balance cannot be negative")
